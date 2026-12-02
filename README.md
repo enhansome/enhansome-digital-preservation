@@ -2,7 +2,7 @@
 
 > Carefully curated list of awesome digital preservation resources.
 
-This [Awesome List](https://github.com/sindresorhus/awesome/blob/main/awesome.md) ⭐ 545,710 | 🐛 102 | 📅 2026-09-02 is one a suite of community-owned resources for digital preservation. See [digipres.org](https://www.digipres.org) or [the digipres.org discussion forum](https://github.com/orgs/digipres/discussions) for more information.
+This [Awesome List](https://github.com/sindresorhus/awesome/blob/main/awesome.md) ⭐ 546,463 | 🐛 102 | 📅 2026-09-02 is one a suite of community-owned resources for digital preservation. See [digipres.org](https://www.digipres.org) or [the digipres.org discussion forum](https://github.com/orgs/digipres/discussions) for more information.
 
 Contributions are welcome. Please add links through pull requests, or create an issue to start a discussion. Please refer to [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidance.  And if obsolescence claims something awesome, there's always the [Archive](ARCHIVED.md).
 
@@ -53,7 +53,7 @@ Spotted digital data at risk, but don't know who can save it?
 
 ### Learn About Digital Preservation
 
-* [Brainscape Digital Preservation Flash Cards](https://www.brainscape.com/p/1FA8-LH-5DKH7) - See <https://github.com/ross-spencer/brainscape-digital-preservation#readme> ⭐ 35 | 🐛 11 | 📅 2020-01-25 for more information.
+* [Brainscape Digital Preservation Flash Cards](https://www.brainscape.com/p/1FA8-LH-5DKH7) - See <https://github.com/ross-spencer/brainscape-digital-preservation#readme> ⭐ 36 | 🐛 11 | 📅 2020-01-25 for more information.
 * The [Getting Started chapter of the Digital Preservation Handbook](https://www.dpconline.org/handbook/getting-started) is a great place to start.
 * [The Digital Preservation Handbook Glossary](https://www.dpconline.org/handbook/glossary) - Introduces a lot of the core terminology.
 * For material that describes the broader issues, you can refer to [Digital Preservation on Wikipedia](https://en.wikipedia.org/wiki/Digital_preservation), and consider contributing to the [Digital Preservation Wikipedia Project](http://en.wikipedia.org/wiki/Wikipedia:WikiProject_Digital_Preservation).
@@ -93,7 +93,7 @@ These tools are accessed using your browser, and work by sending a copy of your 
 
 These tools run entirely in your web browser, so no data is sent anywhere.
 
-* [Demystify Lite](https://ross-spencer.github.io/demystify-lite/) - This runs [Siegfried WASM](https://github.com/richardlehane/siegfried/tree/5e86c0355bcf30bc74e75bc3c4d3ee8a3be35ab8/wasm) ⭐ 275 | 🐛 21 | 🌐 Go | 📅 2026-12-01 on your files in your browser and outputs a [Demystify](https://github.com/exponential-decay/demystify) ⭐ 35 | 🐛 52 | 🌐 HTML | 📅 2026-04-14 formatted report profiling your collection and highlighting files that might require specific attention during appraisal, such as duplicates; and through various preservation activities, such as caring for file names encoded using specific character-encodings.
+* [Demystify Lite](https://ross-spencer.github.io/demystify-lite/) - This runs [Siegfried WASM](https://github.com/richardlehane/siegfried/tree/5e86c0355bcf30bc74e75bc3c4d3ee8a3be35ab8/wasm) ⭐ 276 | 🐛 21 | 🌐 Go | 📅 2026-12-01 on your files in your browser and outputs a [Demystify](https://github.com/exponential-decay/demystify) ⭐ 36 | 🐛 52 | 🌐 HTML | 📅 2026-04-14 formatted report profiling your collection and highlighting files that might require specific attention during appraisal, such as duplicates; and through various preservation activities, such as caring for file names encoded using specific character-encodings.
 * [warc-analyser](https://edsu.github.io/warc-analyzer/) - Proof-of-concept that analyses WARC files in your browser. See <https://github.com/edsu/warc-analyzer> ⭐ 5 | 🐛 0 | 🌐 JavaScript | 📅 2023-02-11 for more information.
 * [Siegfried JS](https://siegfried-js.glitch.me/) - This runs the Siegfried format identification tool on your files in your browser.
 * [CyberChef](https://gchq.github.io/CyberChef/) - The Cyber Swiss Army Knife. Capable of running lots of basic data operations on text or files, including computing things like MD5 or SHA hashes.
@@ -189,8 +189,8 @@ To improve our digital preservation tools, we need to be able to test them and e
 * [JHOVE2's test files](https://github.com/opf-labs/jhove2/tree/master/src/test/resources/examples/) ⭐ 13 | 🐛 3 | 🌐 Java | 📅 2022-01-27
 * [The Skeleton Test Suite](https://github.com/exponential-decay/skeleton-test-suite) ⚠️ Archived - Builds test files from PRONOM binary and container signatures. These can be used to test DROID and other (compatible) identification tools.
 * [PREFORMA Ground Truth Classes](https://github.com/preforma/groundtruth) ⭐ 2 | 🐛 0 | 📅 2017-10-12 - Instructions how to reproduce validation-failing files for Matroska, FFV1, LPCM, TIFF, and PDF formats.
-* [MediaArea-RegressionTestingFiles](https://github.com/MediaArea/MediaArea-RegressionTestingFiles) ⭐ 1 | 🐛 0 | 🌐 Shell | 📅 2026-09-11 - Public regression testing files for MediaArea. Contains AVI, FLV, MPEG Audio, MOV, MPEG-4, MPEG-PS, and Matroska files.
 * [RDSS Archivematica Test Data Corpus](https://github.com/artefactual-labs/rdss-archivematica-test-data-corpus) ⭐ 0 | 🐛 1 | 🌐 HTML | 📅 2017-06-30 - A collection of research dataset files used for testing Archivematica integration and functionality in the JISC Research Data Shared Service (RDSS).
+* [MediaArea-RegressionTestingFiles](https://github.com/MediaArea/MediaArea-RegressionTestingFiles) ⭐ 0 | 🐛 0 | 🌐 Shell | 📅 2026-09-11 - Public regression testing files for MediaArea. Contains AVI, FLV, MPEG Audio, MOV, MPEG-4, MPEG-PS, and Matroska files.
 * The [iPres System Showcase Test Suite](http://www.webarchive.org.uk/datasets/ipres.ds.1/) - Hosted by the UK Web Archive. *Note that UKWA is offline at present.* <!-- markdown-link-check-disable-line -->
 * The [Encyclopedia of Graphics File Formats Companion CD-ROM](https://archive.org/details/EncyclopediaOfGraphicsFileFormatsCompanionCd-rom) contains lots of test files for image formats:
   * [EGFF ISO Image](https://archive.org/download/EncyclopediaOfGraphicsFileFormatsCompanionCd-rom/GFF_CD.ISO)
@@ -280,7 +280,7 @@ Software tools give us the means the interrogate, manipulate, understand and ult
 
 Resources to help build up preservation workflows, e.g. templates for how to use command-line tools, and how to chain things together.
 
-* [AMIA Open Source: List of open workflows for A/V resources](https://github.com/amiaopensource/open-workflows) ⭐ 116 | 🐛 1 | 📅 2025-12-07
+* [AMIA Open Source: List of open workflows for A/V resources](https://github.com/amiaopensource/open-workflows) ⭐ 116 | 🐛 2 | 📅 2025-12-07
 * [ffmprovisr 'Making FFmpeg Easier'](http://amiaopensource.github.io/ffmprovisr/) (example of how to use `ffmpeg` to perform specific tasks)
 
 ## Improve The Tools
@@ -303,4 +303,4 @@ Deep file characterisation enables validation, identification of preservation ri
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
